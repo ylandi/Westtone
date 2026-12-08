@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Westtone — Гитары</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Oswald:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.png?v=2">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo-link">
+        <img src="/images/westtone.png" alt="Westtone Guitar Company" class="logo">
+    </a>
+    <nav class="navigation">
+        <a href="index.html">Главная</a>
+        <a href="guitars.html">Гитары</a>
+        <a href="accessories.html">Аксессуары</a>
+        <a href="reviews.html">Отзывы</a>
+    </nav>
+
+    <div class="header-actions">
+        <div class="search-box">
+    <button class="search-icon" id="searchToggle">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Поиск гитары..."
+    >
+    </div>
+
+    <a href="account.html" class="header-icon" aria-label="Account">
+    <i class="fa-regular fa-user"></i>
+    </a>
+
+    <a href="cart.html" class="header-icon" aria-label="Cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+    </a>
+    </div>
+</header>
+
+
+<main class="container">
+
+    <div class="catalog-head">
+        <div>
+            <span class="eyebrow">КОЛЛЕКЦИЯ WESTTONE</span>
+            <h2>Гитары</h2>
+        </div>
+        <a href="#">СМОТРЕТЬ ВСЕ →</a>
+    </div>
+
+
+    <!-- ОСНОВНОЙ БЛОК: 4 ГИТАРЫ + ФОТО -->
+
+    <section class="catalog-feature" id="products">
+        <div class="guitar-grid">
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <span class="guitar-badge">BESTSELLER</span>
+                    <img src="images/guitar1.png" alt="Fender Stratocaster">
+                </div>
+                <div class="guitar-info">
+                    <p>FENDER</p>
+                    <h3>Stratocaster</h3>
+                    <div class="guitar-price">185 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>  
+
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar2.png" alt="Gibson Les Paul">
+                </div>
+                <div class="guitar-info">
+                    <p>GIBSON</p>
+                    <h3>Les Paul</h3>
+                    <div class="guitar-price">320 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar3.png" alt="Fender Telecaster">
+                </div>
+
+                <div class="guitar-info">
+                    <p>FENDER</p>
+                    <h3>Telecaster</h3>
+                    <div class="guitar-price">210 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar4.png" alt="Gibson SG Standard">
+                </div>
+
+                <div class="guitar-info">
+                    <p>GIBSON</p>
+                    <h3>SG Standard</h3>
+                    <div class="guitar-price">275 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- БОЛЬШАЯ ФОТОГРАФИЯ СПРАВА -->
+
+        <div class="catalog-photo">
+            <img src="images/concert.jpg" alt="Live guitar performance">
+
+            <div class="catalog-photo-text">
+                <span>WESTTONE GUITAR COMPANY</span>
+                <h2>THE SOUND<br>OF LEGENDS.</h2>
+                <p>Музыка начинается с твоего инструмента.</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ОСТАЛЬНЫЕ ГИТАРЫ -->
+
+    <section class="catalog-more">
+
+        <div class="catalog-head">
+            <div>
+                <span class="eyebrow">ОТКРОЙ СВОЙ ЗВУК</span>
+                <h2>Другие модели</h2>
+            </div>
+        </div>
+
+
+        <div class="guitar-grid">
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar5.png" alt="Ibanez RG Series">
+                </div>
+
+                <div class="guitar-info">
+                    <p>IBANEZ</p>
+                    <h3>RG Series</h3>
+                    <div class="guitar-price">195 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar6.png" alt="Yamaha Pacifica">
+                </div>
+
+                <div class="guitar-info">
+                    <p>YAMAHA</p>
+                    <h3>Pacifica 112V</h3>
+                    <div class="guitar-price">145 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar7.png" alt="Fender Jazzmaster">
+                </div>
+
+                <div class="guitar-info">
+                    <p>FENDER</p>
+                    <h3>Jazzmaster</h3>
+                    <div class="guitar-price">235 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar8.png" alt="PRS SE Custom 24">
+                </div>
+
+                <div class="guitar-info">
+                    <p>PRS</p>
+                    <h3>SE Custom 24</h3>
+                    <div class="guitar-price">290 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar9.png" alt="Epiphone Casino">
+                </div>
+
+                <div class="guitar-info">
+                    <p>EPIPHONE</p>
+                    <h3>Casino</h3>
+                    <div class="guitar-price">260 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+            <!-- GUITAR 10 -->
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar10.png" alt="Gibson Flying V">
+                </div>
+
+                <div class="guitar-info">
+                    <p>GIBSON</p>
+                    <h3>Flying V</h3>
+                    <div class="guitar-price">290 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <!-- GUITAR 11 -->
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar11.png" alt="Gibson Explorer">
+                </div>
+
+                <div class="guitar-info">
+                    <p>GIBSON</p>
+                    <h3>Explorer</h3>
+                    <div class="guitar-price">310 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <!-- GUITAR 12 -->
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar12.png" alt="Jackson Rhoads V">
+                </div>
+
+                <div class="guitar-info">
+                    <p>JACKSON</p>
+                    <h3>Rhoads V</h3>
+                    <div class="guitar-price">275 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar13.png" alt="Ibanez AZ Series">
+                </div>
+
+                <div class="guitar-info">
+                    <p>IBANEZ</p>
+                    <h3>Ibanez AZ Series</h3>
+                    <div class="guitar-price">225 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+            
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar14.png" alt="Revstar Standard">
+                </div>
+
+                <div class="guitar-info">
+                    <p>FENDER</p>
+                    <h3>Revstar Standard</h3>
+                    <div class="guitar-price">250 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar15.png" alt="Yamaha Revstar Standard">
+                </div>
+
+                <div class="guitar-info">
+                    <p>YAMAHA</p>
+                    <h3>Yamaha Revstar Standard</h3>
+                    <div class="guitar-price">240 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+            <div class="guitar-card">
+                <div class="guitar-image">
+                    <img src="images/guitar16.png" alt="Fender Jaguar">
+                </div>
+                <div class="guitar-info">
+                    <p>FENDER</p>
+                    <h3>Jaguar</h3>
+                    <div class="guitar-price">265 000 ₸</div>
+                    <span>СМОТРЕТЬ →</span>
+                </div>
+            </div>
+
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="index.html">
+                    <img src="images/westtone.png" alt="Westtone" class="footer-logo">
+                </a>
+                <p>Westtone Guitar Company — магазин музыкальных инструментов известных мировых производителей.</p>
+                <p>Найди свой звук.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>НАВИГАЦИЯ</h3>
+                <a href="index.html">Главная</a>
+                <a href="guitars.html">Гитары</a>
+                <a href="#about">Аксессуары</a>
+                <a href="#advantages">Отзывы</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>ИНФОРМАЦИЯ</h3>
+                <a href="#">Доставка и оплата</a>
+                <a href="#">Контакты</a>
+                <a href="#">Политика конфиденциальности</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>СВЯЗАТЬСЯ С НАМИ</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                <p>Следи за новостями Westtone</p>
+            </div>
+        </div>
+
+        <div class="footer-brands">
+            <span class="brand-fender">Fender</span>
+            <span class="brand-gibson">Gibson</span>
+            <span class="brand-ibanez">Ibanez</span>
+            <span class="brand-yamaha">YAMAHA</span>
+            <span class="brand-prs">PRS</span>
+            <span class="brand-epiphone">Epiphone</span>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 WESTTONE GUITAR COMPANY. ALL RIGHTS RESERVED.</p>
+            <span>MADE FOR MUSIC LOVERS.</span>
+        </div>
+    </footer>
+        <script src="script.js"></script>
+</body>
+</html>

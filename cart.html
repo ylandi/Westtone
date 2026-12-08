@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WESTTONE — Корзина</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/favicon.png?v=2">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo-link">
+            <img src="images/westtone.png" alt="Westtone Guitar Company" class="logo">
+        </a>
+
+        <nav class="navigation">
+            <a href="index.html">Главная</a>
+            <a href="guitars.html">Гитары</a>
+            <a href="accessories.html">Аксессуары</a>
+            <a href="reviews.html">Отзывы</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="account.html" class="header-icon" aria-label="Account">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+            <a href="cart.html" class="header-icon" aria-label="Cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+    </header>
+
+    <main class="cart-container">
+
+        <div class="cart-heading">
+            <p class="cart-subtitle">YOUR SELECTION</p>
+            <h1>МОЯ КОРЗИНА</h1>
+        </div>
+
+        <div class="cart-layout">
+
+            <section class="cart-products">
+                <div id="cartItems">
+                    <p class="cart-empty">Твоя корзина пока пуста.</p>
+                </div>
+            </section>
+
+            <aside class="cart-summary">
+                <h2>ВАШ ЗАКАЗ</h2>
+
+                <div class="cart-summary-row">
+                    <span>Товаров:</span>
+                    <span id="cartCount">0</span>
+                </div>
+
+                <div class="cart-summary-row cart-total">
+                    <span>Итого:</span>
+                    <span id="cartTotal">0 ₸</span>
+                </div>
+
+                <button id="checkoutButton" class="checkout-button">
+                    ОФОРМИТЬ ЗАКАЗ
+                </button>
+
+                <a href="guitars.html" class="continue-shopping">
+                    ← ПРОДОЛЖИТЬ ПОКУПКИ
+                </a>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="cart.js"></script>
+</body>
+</html>
+

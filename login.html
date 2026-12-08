@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WESTTONE — Вход</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.png?v=2">
+</head>
+<body>
+
+    <header class="auth-header">
+        <a href="index.html" class="auth-logo">WESTTONE</a>
+        <a href="index.html" class="auth-back">← НА ГЛАВНУЮ</a>
+    </header>
+
+    <main class="auth-container">
+        <section class="auth-card">
+
+            <p class="auth-subtitle">WELCOME BACK</p>
+            <h1>ВОЙТИ В АККАУНТ</h1>
+            <p class="auth-description">
+                Продолжай искать свой собственный звук.
+            </p>
+
+            <form id="loginForm">
+
+                <label for="email">ЭЛЕКТРОННАЯ ПОЧТА</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="example@email.com"
+                    required
+                >
+
+                <label for="password">ПАРОЛЬ</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Введите пароль"
+                    required
+                >
+
+                <p id="authMessage" class="auth-message"></p>
+
+                <button type="submit" class="auth-button">
+                    ВОЙТИ
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                Ещё нет аккаунта?
+                <a href="register.html">Зарегистрироваться</a>
+            </p>
+
+        </section>
+    </main>
+
+    <script src="auth.js"></script>
+</body>
+</html>

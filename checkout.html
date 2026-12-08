@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WESTTONE — Оформление заказа</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="checkout.css">
+    <link rel="icon" type="image/png" href="images/favicon.png?v=2">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo-link">
+            <img src="images/westtone.png" alt="Westtone Guitar Company" class="logo">
+        </a>
+
+        <nav class="navigation">
+            <a href="index.html">Главная</a>
+            <a href="guitars.html">Гитары</a>
+            <a href="accessories.html">Аксессуары</a>
+            <a href="reviews.html">Отзывы</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="account.html" class="header-icon">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="cart.html" class="header-icon">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+    </header>
+
+    <main class="checkout-container">
+        <h1>ОФОРМЛЕНИЕ ЗАКАЗА</h1>
+
+        <section class="checkout-details">
+            <h2>Данные покупателя</h2>
+
+            <form id="checkoutForm">
+                <label for="customerName">Имя</label>
+                <input type="text" id="customerName" required>
+
+                <label for="customerPhone">Телефон</label>
+                <input type="tel" id="customerPhone" required>
+
+                <label for="customerAddress">Адрес доставки</label>
+                <textarea id="customerAddress" required></textarea>
+
+                <h2>Оплата банковской картой</h2>
+
+                <label for="cardNumber">Номер карты</label>
+                <input
+                    type="text"
+                    id="cardNumber"
+                    placeholder="0000 0000 0000 0000"
+                    maxlength="19"
+                    autocomplete="cc-number"
+                    required
+                >
+
+                <label for="cardExpiry">Срок действия</label>
+                <input
+                    type="text"
+                    id="cardExpiry"
+                    placeholder="MM/YY"
+                    maxlength="5"
+                    autocomplete="cc-exp"
+                    required
+                >
+
+                <label for="cardCVV">CVV / CVC</label>
+                <input
+                    type="password"
+                    id="cardCVV"
+                    placeholder="123"
+                    maxlength="4"
+                    autocomplete="cc-csc"
+                    required
+                >
+
+                <h2>Ваш заказ</h2>
+                <div id="checkoutItems"></div>
+
+                <p>Итого: <span id="checkoutTotal">0 ₸</span></p>
+
+                <button type="submit" id="placeOrderButton">
+                    ПОДТВЕРДИТЬ ЗАКАЗ
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <script src="checkout.js"></script>
+</body>
+</html>

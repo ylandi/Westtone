@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WESTTONE — Личный кабинет</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.png?v=2">
+</head>
+<body>
+
+    <header class="auth-header">
+        <a href="index.html" class="auth-logo">WESTTONE</a>
+        <a href="index.html" class="auth-back">← НА ГЛАВНУЮ</a>
+    </header>
+
+    <main class="account-container">
+
+        <section class="account-header">
+            <p class="auth-subtitle">WELCOME TO WESTTONE</p>
+            <h1>ЛИЧНЫЙ КАБИНЕТ</h1>
+            <p id="accountGreeting">Загрузка...</p>
+        </section>
+
+        <section class="account-card">
+            <h2>МОЙ ПРОФИЛЬ</h2>
+
+            <div class="account-info">
+                <p>ИМЯ</p>
+                <span id="accountName">Загрузка...</span>
+            </div>
+
+            <div class="account-info">
+                <p>ЭЛЕКТРОННАЯ ПОЧТА</p>
+                <span id="accountEmail">Загрузка...</span>
+            </div>
+
+            <button id="logoutButton" class="auth-button">
+                ВЫЙТИ ИЗ АККАУНТА
+            </button>
+        </section>
+
+        <section class="account-card">
+            <h2>ИСТОРИЯ ЗАКАЗОВ</h2>
+            <div id="ordersList">
+                <p>Загрузка заказов...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="account.js"></script>
+</body>
+</html>
